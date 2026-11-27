@@ -1,0 +1,103 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String     @id @default(cuid())
+  name         String
+  email        String     @unique
+  passwordHash String     @map("password_hash")
+  phone        String?
+  avatarUrl    String?    @map("avatar_url")
+  role         String     @default("CUSTOMER") // 'ADMIN' | 'CUSTOMER'
+  createdAt    DateTime   @default(now()) @map("created_at")
+  bookings     Booking[]
+  wishlists    Wishlist[]
+
+  @@map("users")
+}
+
+model Destination {
+  id          String     @id @default(cuid())
+  title       String
+  province    String
+  category    String     @default("Islands & Marine")
+  slug        String     @unique
+  description String
+  duration    String     @default("3 Days 2 Nights")
+  pricePerPax Int        @map("price_per_pax")
+  facilities  String     @default("[]") // JSON array of strings
+  itinerary   String     @default("[]") // JSON array of { day, title, description }
+  imageUrl    String     @map("image_url")
+  galleryUrls String     @default("[]") @map("gallery_urls") // JSON array of strings
+  latitude    Float
+  longitude   Float
+  isFeatured  Boolean    @default(false) @map("is_featured")
+  createdAt   DateTime   @default(now()) @map("created_at")
+  bookings    Booking[]
+  wishlists   Wishlist[]
+
+  @@map("destinations")
+}
+
+model Booking {
+  id              String      @id @default(cuid())
+  bookingCode     String      @unique @map("booking_code")
+  userId          String      @map("user_id")
+  destinationId   String      @map("destination_id")
+  travelDate      DateTime    @map("travel_date")
+  paxCount        Int         @map("pax_count")
+  totalPrice      Int         @map("total_price")
+  notes           String?
+  paymentMethod   String      @default("Transfer Bank / QRIS") @map("payment_method")
+  paymentProofUrl String?     @map("payment_proof_url")
+  status          String      @default("PENDING") // 'PENDING' | 'PAID' | 'CONFIRMED' | 'CANCELLED'
+  createdAt       DateTime    @default(now()) @map("created_at")
+  user            User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  destination     Destination @relation(fields: [destinationId], references: [id], onDelete: Cascade)
+
+  @@map("bookings")
+}
+
+model Wishlist {
+  id            String      @id @default(cuid())
+  userId        String      @map("user_id")
+  destinationId String      @map("destination_id")
+  createdAt     DateTime    @default(now()) @map("created_at")
+  user          User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  destination   Destination @relation(fields: [destinationId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, destinationId])
+  @@map("wishlists")
+}
+
+model SiteSetting {
+  id                    String   @id @default("main")
+  heroTitle             String   @map("hero_title")
+  heroSubtitle          String   @map("hero_subtitle")
+  heroBadge             String   @map("hero_badge")
+  heroImage             String   @map("hero_image")
+  heroDestinationSlug   String?  @map("hero_destination_slug")
+  featuredDestinationId String?  @map("featured_destination_id")
+  featuredSubtitle      String   @map("featured_subtitle")
+  featuredTitle         String   @map("featured_title")
+  featuredDescription   String   @map("featured_description")
+  featuredQuote         String   @map("featured_quote")
+  polaroidImages        String   @default("[]") @map("polaroid_images") // JSON array of { url, caption }
+  videoUrl              String   @map("video_url")
+  videoThumbnail        String   @map("video_thumbnail")
+  videoQuote            String   @map("video_quote")
+  aboutTitle            String   @map("about_title")
+  aboutDescription      String   @map("about_description")
+  contactEmail          String   @map("contact_email")
+  contactPhone          String   @map("contact_phone")
+  contactAddress        String   @map("contact_address")
+  updatedAt             DateTime @updatedAt @map("updated_at")
+
+  @@map("site_settings")
+}
