@@ -434,7 +434,7 @@ function DestinationModalContent({
                         <span className="font-mono font-bold text-slate-900">
                           8801-0812-9000-1122
                         </span>{" "}
-                        a.n. PT NusaExplore Nusantara, lalu unggah bukti
+                        a.n. PT HorizonEscape Nusantara, lalu unggah bukti
                         transfer di bawah ini.
                       </p>
                     </div>
@@ -476,7 +476,7 @@ function DestinationModalContent({
                       Bukti Pembayaran Berhasil Diunggah!
                     </h4>
                     <p className="text-xs text-slate-600 mt-1 leading-relaxed">
-                      Tim Admin NusaExplore akan segera memverifikasi pesanan
+                      Tim Admin HorizonEscape akan segera memverifikasi pesanan
                       Anda. Setelah dikonfirmasi, E-Ticket siap dicetak dari
                       Dashboard Pelanggan.
                     </p>
@@ -559,7 +559,7 @@ function DestinationModalContent({
                   {[
                     "BCA Virtual Account",
                     "Mandiri Virtual Account",
-                    "QRIS NusaExplore",
+                    "QRIS HorizonEscape",
                   ].map((method) => (
                     <button
                       key={method}

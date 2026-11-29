@@ -1,21 +1,21 @@
-# NusaExplore — Case Study
+# HorizonEscape — Case Study
 
 ## Ringkasan Proyek
 
-**NusaExplore** adalah platform web untuk menemukan, membandingkan, dan memesan paket wisata kepulauan Indonesia — mulai dari Labuan Bajo/Komodo, Lombok, Raja Ampat, hingga Waerebo. Fokusnya bukan sekadar menjadi katalog destinasi, tetapi menyatukan seluruh alur transaksi dalam satu tempat:
+**HorizonEscape** adalah platform web untuk menemukan, membandingkan, dan memesan paket wisata kepulauan Indonesia — mulai dari Labuan Bajo/Komodo, Lombok, Raja Ampat, hingga Waerebo. Fokusnya bukan sekadar menjadi katalog destinasi, tetapi menyatukan seluruh alur transaksi dalam satu tempat:
 
 **eksplorasi destinasi → pilih tanggal & jumlah peserta → pemesanan → unggah bukti pembayaran → verifikasi admin → e-ticket siap cetak.**
 
 | | |
 |---|---|
-| **Nama produk** | NusaExplore |
+| **Nama produk** | HorizonEscape |
 | **Jenis** | Web app pemesanan paket wisata (responsive) |
 | **Peran** | Full-stack Developer (end-to-end) |
 | **Timeline** | [isi durasi, contoh: 4–6 minggu] |
 | **Stack utama** | Next.js 16, React 19, TypeScript, Tailwind CSS v4, Prisma, SQLite, Zustand, Leaflet |
 | **Status** | Functional prototype / portfolio project [sesuaikan] |
 
-> **Satu kalimat:** NusaExplore dibuat untuk memindahkan proses pemesanan paket wisata dari DM dan chat yang tersebar ke satu alur digital yang transparan, aman, dan bisa dilacak oleh traveler maupun admin.
+> **Satu kalimat:** HorizonEscape dibuat untuk memindahkan proses pemesanan paket wisata dari DM dan chat yang tersebar ke satu alur digital yang transparan, aman, dan bisa dilacak oleh traveler maupun admin.
 
 ---
 
@@ -365,4 +365,4 @@ Agar case study tetap jujur, berikut batasan yang perlu disebutkan:
 
 ## Penutup
 
-NusaExplore adalah studi tentang bagaimana sebuah alur transaksi yang biasanya tersebar di banyak chat bisa disatukan menjadi satu produk: discovery yang menarik, booking yang jelas, verifikasi yang terkontrol, dan tiket yang bisa dipegang. Bagi saya, proyek ini menunjukkan kemampuan membangun produk secara end-to-end — dari model data dan API hingga detail UI yang terasa nyaman digunakan.
+HorizonEscape adalah studi tentang bagaimana sebuah alur transaksi yang biasanya tersebar di banyak chat bisa disatukan menjadi satu produk: discovery yang menarik, booking yang jelas, verifikasi yang terkontrol, dan tiket yang bisa dipegang. Bagi saya, proyek ini menunjukkan kemampuan membangun produk secara end-to-end — dari model data dan API hingga detail UI yang terasa nyaman digunakan.

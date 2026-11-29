@@ -410,7 +410,7 @@ export function LandingPageClient({
           <div className="flex items-center gap-2.5">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-[#F1F5F9] px-3.5 py-1.5 text-xs font-semibold text-slate-700">
               <Instagram className="w-3.5 h-3.5 text-[#D3453B]" />
-              @nusaexplore.id
+              @horizonescape.id
             </span>
             <button
               type="button"
@@ -671,7 +671,7 @@ export function LandingPageClient({
             <div className="lg:col-span-7 space-y-5">
               <div className="inline-flex items-center gap-2 rounded-full bg-[#1B7A43]/20 border border-[#1B7A43]/40 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.18em] text-emerald-300">
                 <Sparkles className="w-3.5 h-3.5" />
-                NusaExplore Indonesia
+                HorizonEscape Indonesia
               </div>
               <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight">
                 {settings.about_title}
@@ -764,7 +764,7 @@ export function LandingPageClient({
 
           <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
             <div>
-              © {new Date().getFullYear()} NusaExplore Indonesia. Developer by Adipraja
+              © {new Date().getFullYear()} HorizonEscape Indonesia. Developer by Adipraja
             </div>
             <div className="flex items-center gap-5">
               <button

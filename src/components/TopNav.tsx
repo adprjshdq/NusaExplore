@@ -187,21 +187,21 @@ export function TopNav() {
           >
             <a
               href="#explore"
-              aria-label="Instagram NusaExplore"
+              aria-label="Instagram HorizonEscape"
               className="p-1.5 rounded-full hover:bg-white/15 transition-colors"
             >
               <Instagram className="w-4 h-4" />
             </a>
             <a
               href="#gallery"
-              aria-label="YouTube NusaExplore"
+              aria-label="YouTube HorizonEscape"
               className="p-1.5 rounded-full hover:bg-white/15 transition-colors"
             >
               <Youtube className="w-4 h-4" />
             </a>
             <a
               href="#maps"
-              aria-label="NusaExplore Routes"
+              aria-label="HorizonEscape Routes"
               className="p-1.5 rounded-full hover:bg-white/15 transition-colors"
             >
               <Compass className="w-4 h-4" />

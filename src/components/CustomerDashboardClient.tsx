@@ -226,7 +226,7 @@ export function CustomerDashboardClient({
             <div className="flex items-center gap-2">
               <Compass className="w-5 h-5 text-[#1B7A43]" />
               <span className="font-extrabold text-slate-900">
-                NusaExplore Traveler
+                HorizonEscape Traveler
               </span>
             </div>
           </div>

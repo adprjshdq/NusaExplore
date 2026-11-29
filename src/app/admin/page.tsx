@@ -84,9 +84,9 @@ export default async function AdminPage() {
         video_url: "",
         video_thumbnail: "/images/video-teaser-bg.jpg",
         video_quote: "",
-        about_title: "Tentang NusaExplore",
+        about_title: "Tentang HorizonEscape",
         about_description: "",
-        contact_email: "concierge@nusaexplore.id",
+        contact_email: "concierge@horizonescape.id",
         contact_phone: "+62 812-9000-1122",
         contact_address: "Labuan Bajo, NTT",
       };

@@ -18,7 +18,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "NusaExplore — Curated Indonesian Archipelago Expeditions",
+  title: "HorizonEscape — Curated Indonesian Archipelago Expeditions",
   description:
     "Platform eksplorasi dan pemesanan paket wisata alam Indonesia — Labuan Bajo, Pulau Padar, Raja Ampat, Pulau Lombok, Waerebo, dan Gili Trawangan.",
 };

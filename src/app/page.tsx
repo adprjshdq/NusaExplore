@@ -42,10 +42,10 @@ export default async function HomePage() {
         video_thumbnail: "/images/video-teaser-bg.jpg",
         video_quote:
           "“Di antara ribuan pulau khatulistiwa, ketenangan sejati selalu ditemukan di tempat daratan bertemu cakrawala biru.”",
-        about_title: "Tentang NusaExplore",
+        about_title: "Tentang HorizonEscape",
         about_description:
           "Platform kurasi wisata alam dan budaya Indonesia yang menghubungkan traveler dengan operator lokal terpercaya.",
-        contact_email: "concierge@nusaexplore.id",
+        contact_email: "concierge@horizonescape.id",
         contact_phone: "+62 812-9000-1122",
         contact_address: "Labuan Bajo, Nusa Tenggara Timur",
       };

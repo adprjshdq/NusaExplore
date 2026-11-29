@@ -5,7 +5,7 @@ import { PrismaClient } from "@prisma/client";
 const prisma = new PrismaClient();
 
 async function main() {
-  console.log("Seeding NusaExplore database...");
+  console.log("Seeding HorizonEscape database...");
 
   const adminPasswordHash = await bcrypt.hash("admin123", 10);
   const customerPasswordHash = await bcrypt.hash("user123", 10);
@@ -428,10 +428,10 @@ async function main() {
       videoThumbnail: "/images/video-teaser-bg.jpg",
       videoQuote:
         "“Di antara ribuan pulau khatulistiwa, ketenangan sejati selalu ditemukan di tempat daratan bertemu cakrawala biru.”",
-      aboutTitle: "Tentang NusaExplore",
+      aboutTitle: "Tentang HorizonEscape",
       aboutDescription:
-        "NusaExplore adalah platform kurasi ekspedisi wisata alam dan budaya Indonesia yang menghubungkan traveler dengan operator lokal terpercaya di Flores, Lombok, hingga Raja Ampat. Setiap paket dirancang dengan standar keselamatan tinggi, transparansi biaya, dan komitmen pelestarian ekosistem laut serta masyarakat adat setempat.",
-      contactEmail: "concierge@nusaexplore.id",
+        "HorizonEscape adalah platform kurasi ekspedisi wisata alam dan budaya Indonesia yang menghubungkan traveler dengan operator lokal terpercaya di Flores, Lombok, hingga Raja Ampat. Setiap paket dirancang dengan standar keselamatan tinggi, transparansi biaya, dan komitmen pelestarian ekosistem laut serta masyarakat adat setempat.",
+      contactEmail: "concierge@horizonescape.id",
       contactPhone: "+62 812-9000-1122",
       contactAddress:
         "Jl. Soekarno Hatta No. 88, Labuan Bajo, Manggarai Barat, Nusa Tenggara Timur 86763",
@@ -473,7 +473,7 @@ async function main() {
         paxCount: 3,
         totalPrice: padar.pricePerPax * 3,
         notes: "Berangkat pagi untuk sunrise trekking.",
-        paymentMethod: "QRIS NusaExplore",
+        paymentMethod: "QRIS HorizonEscape",
         paymentProofUrl: "/images/dest-pulau-padar.jpg",
         status: "PAID",
       },

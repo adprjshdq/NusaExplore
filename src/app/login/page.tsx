@@ -64,7 +64,7 @@ export default function LoginPage() {
             <Compass className="w-5 h-5" />
           </div>
           <span className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#1B7A43]">
-            NusaExplore
+            HorizonEscape
           </span>
         </div>
 

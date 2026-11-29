@@ -14,7 +14,7 @@ interface VideoTeaserModalProps {
 export function VideoTeaserModal({
   videoUrl,
   quote,
-  title = "NusaExplore Archipelago Film",
+  title = "HorizonEscape Archipelago Film",
 }: VideoTeaserModalProps) {
   const { videoModalOpen, setVideoModalOpen } = useAppStore();
   const embedUrl = getYouTubeEmbedUrl(videoUrl);

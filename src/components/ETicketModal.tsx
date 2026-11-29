@@ -58,7 +58,7 @@ export function ETicketModal({ booking, onClose }: ETicketModalProps) {
               <div className="flex items-center gap-2 text-[#1B7A43]">
                 <Compass className="w-6 h-6" />
                 <span className="text-xl font-extrabold tracking-tight text-slate-900">
-                  NusaExplore
+                  HorizonEscape
                 </span>
               </div>
               <p className="text-xs text-slate-500 mt-1">
@@ -152,7 +152,7 @@ export function ETicketModal({ booking, onClose }: ETicketModalProps) {
           <div className="border-t border-dashed border-slate-200 pt-5 flex items-center justify-between gap-4">
             <div className="text-xs text-slate-500 max-w-md leading-relaxed">
               Tunjukkan E-Ticket ini kepada pemandu lokal atau kru pelabuhan
-              NusaExplore saat check-in keberangkatan. Hubungi concierge kami di{" "}
+              HorizonEscape saat check-in keberangkatan. Hubungi concierge kami di{" "}
               <strong className="text-slate-700">+62 812-9000-1122</strong> jika
               membutuhkan bantuan penjemputan.
             </div>

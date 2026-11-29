@@ -5,11 +5,11 @@ import { prisma } from "@/lib/prisma";
 import type { UserDTO, UserRole } from "@/types";
 import { serializeUser } from "@/lib/serializers";
 
-export const AUTH_COOKIE_NAME = "nusaexplore_session";
+export const AUTH_COOKIE_NAME = "horizonescape_session";
 
 function getJwtSecret(): Uint8Array {
   const secret =
-    process.env.JWT_SECRET || "nusaexplore-editorial-secret-key-2026";
+    process.env.JWT_SECRET || "horizonescape-editorial-secret-key-2026";
   return new TextEncoder().encode(secret);
 }
 
